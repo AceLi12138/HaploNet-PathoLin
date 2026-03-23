@@ -1,25 +1,25 @@
-# PathoLin
+# HaploLin
 
-PathoLin is an automated and dynamic lineage assignment and nomenclature framework for viral pathogens based on haplotype network topology.
-From continuously evolving mutations to stable lineage labels, PathoLin is designed as a practical workflow you can run end to end.
+HaploLin is an automated and dynamic lineage assignment and nomenclature framework for viral pathogens based on haplotype network topology.
+From continuously evolving mutations to stable lineage labels, HaploLin is designed as a practical workflow you can run end to end.
 
 Language: [English](README.md) | [中文](README.zh-CN.md)
 
 ## Workflow Overview
 
 <p align="center">
-  <img src="img/workflow.jpg" alt="PathoLin workflow" width="900" />
+  <img src="img/workflow.jpg" alt="HaploLin workflow" width="900" />
 </p>
-<p align="center"><em>Figure. End-to-end PathoLin workflow from preprocessing to dynamic lineage naming.</em></p>
+<p align="center"><em>Figure. End-to-end HaploLin workflow from preprocessing to dynamic lineage naming.</em></p>
 
 ## Usage Instructions
 
 ### Environment Configuration
 
 ```bash
-cd /path/to/HaploNet-PathoLin
-conda create --name patholin python=3.8
-conda activate patholin
+cd /path/to/HaploNet-HaploLin
+conda create --name HaploLin python=3.8
+conda activate HaploLin
 pip install -r requirements.txt
 ```
 
@@ -103,7 +103,7 @@ bash Mpox/ALL_distance.sh
 
 ## Other Usage
 
-### Rapid Lineage Identification (PathoLin-GRU)
+### Rapid Lineage Identification (HaploLin-GRU)
 
 Use the trained model for SARS-CoV-2 lineage identification:
 
