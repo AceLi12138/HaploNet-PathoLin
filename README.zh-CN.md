@@ -1,16 +1,16 @@
-# PathoLin
+# HaploLin
 
-PathoLin 是一个基于单倍型网络拓扑的病原体自动化、动态谱系划分与命名框架。
-从持续累积的突变到稳定可追踪的谱系标签，PathoLin 提供了一条可落地的完整流程。
+HaploLin 是一个基于单倍型网络拓扑的病原体自动化、动态谱系划分与命名框架。
+从持续累积的突变到稳定可追踪的谱系标签，HaploLin 提供了一条可落地的完整流程。
 
 语言切换：[English](README.md) | [中文](README.zh-CN.md)
 
 ## 流程总览
 
 <p align="center">
-  <img src="img/workflow.jpg" alt="PathoLin 流程图" width="900" />
+  <img src="img/workflow.jpg" alt="HaploLin 流程图" width="900" />
 </p>
-<p align="center"><em>图：PathoLin 从数据预处理到动态谱系命名的完整流程。</em></p>
+<p align="center"><em>图：HaploLin 从数据预处理到动态谱系命名的完整流程。</em></p>
 
 ## 使用说明
 
@@ -18,8 +18,8 @@ PathoLin 是一个基于单倍型网络拓扑的病原体自动化、动态谱�
 
 ```bash
 cd /path/to/HaploNet-PathoLin
-conda create --name patholin python=3.8
-conda activate patholin
+conda create --name HaploLin python=3.8
+conda activate HaploLin
 pip install -r requirements.txt
 ```
 
@@ -103,7 +103,7 @@ bash Mpox/ALL_distance.sh
 
 ## 其他用法
 
-### 快速谱系识别（PathoLin-GRU）
+### 快速谱系识别（HaploLin-GRU）
 
 使用训练好的模型进行 SARS-CoV-2 谱系识别：
 

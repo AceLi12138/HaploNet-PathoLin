@@ -17,7 +17,7 @@ Language: [English](README.md) | [中文](README.zh-CN.md)
 ### Environment Configuration
 
 ```bash
-cd /path/to/HaploNet-HaploLin
+cd /path/to/HaploNet-PathoLin
 conda create --name HaploLin python=3.8
 conda activate HaploLin
 pip install -r requirements.txt
